@@ -6,9 +6,10 @@ Réalisation des trois circuits décrits :
 
 LED : 
 ![WhatsApp Image 2025-09-29 à 12 34 18_4e4263bc](https://github.com/user-attachments/assets/92553b37-3695-4d48-9a5a-42c7388ecdab)
-
+Button :
 ![WhatsApp Image 2025-09-29 à 12 34 18_2f0610eb](https://github.com/user-attachments/assets/9bf6b5bc-cb63-4068-bc74-44e13aaeb3ae)
+DHT11 :
 ![WhatsApp Image 2025-09-29 à 12 34 18_dcddf084](https://github.com/user-attachments/assets/46aaa47a-d836-4700-8eb9-d3d7e7a3b949)
 
 
-Pour chacun des circuits, uploadr le code correspondant, après avoir mis a jour les données marquées par la balise TODO dans le code
+Pour chacun des circuits, uploader le code correspondant, après avoir mis a jour les données marquées par la balise TODO dans le code
