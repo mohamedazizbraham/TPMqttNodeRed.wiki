@@ -47,6 +47,7 @@ ssh iot@172.18.32.66
 
 ✅ Interprétation : la session SSH distante fonctionne.  
 ➡️ À partir de maintenant, utilisation possible en mode **Headless** (sans écran ni clavier).
+Remarque : Mot de passe SSH : ### iotisis ###
 
 ---
 
