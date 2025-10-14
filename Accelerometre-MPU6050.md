@@ -8,6 +8,7 @@
 | GND     | GND              |
 | SCL     | IO22             |
 | SDA     | IO21             |
+<img width="477" height="636" alt="image" src="https://github.com/user-attachments/assets/4dc4d2f1-42d4-4acf-bbb2-afbded2149a7" />
 
 ## 📦 Configuration PlatformIO
 
@@ -38,5 +39,10 @@ Le capteur affiche en continu :
 - **Accélération** sur les 3 axes (m/s²)
 - **Rotation** du gyroscope (rad/s)
 - **Température** interne (°C)
+<img width="472" height="357" alt="image" src="https://github.com/user-attachments/assets/13fd829f-c35f-4958-85e4-8c05d611344e" />
 
-![WhatsApp Image 2025-10-14 à 11 13 46_77cb7825](https://github.com/user-attachments/assets/e9805248-71be-417d-b3ec-cc3bb02f120b)
+
+
+
+
+
