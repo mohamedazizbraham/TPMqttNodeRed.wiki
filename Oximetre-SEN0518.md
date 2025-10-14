@@ -65,4 +65,5 @@ Montage:
 ![WhatsApp Image 2025-10-14 à 11 40 58_cc5873ff](https://github.com/user-attachments/assets/0119ba6f-9bb8-43e4-b272-c93a627349fb)
 
 Résultats:
-<img width="533" height="138" alt="image" src="https://github.com/user-attachments/assets/623384c8-a59f-4b2d-8b57-3630bbc4f931" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/623384c8-a59f-4b2d-8b57-3630bbc4f931" />
