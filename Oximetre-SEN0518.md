@@ -67,22 +67,31 @@ void loop()
 **# Montage:**
 ![WhatsApp Image 2025-10-14 à 11 40 58_cc5873ff](https://github.com/user-attachments/assets/0119ba6f-9bb8-43e4-b272-c93a627349fb)
 
- **#  Applications**
+ 💡 Applications possibles
 
-- Heart rate blood oxygen project
+Projet de mesure de fréquence cardiaque et d’oxygénation du sang
 
-- Home heart rate oximeter
+Oxymètre domestique DIY
 
-- Long-term heart rate and blood oxygen monitoring project
+Suivi à long terme de la fréquence cardiaque et de la SpO2
 
- **# Specification**
-Power Supply Voltage: 3.3V/5V
-Working Current: <15mA
-Communication Method: I2C/UART
-I2C Address: 0x57
-Serial Port Baud Rate: 9600
-Operating Temperature Range: -40℃~85℃
-Product Size: 25.5×32mm/0.98×1.26inch
+ <html>
+<body>
+<!--StartFragment--><h2 data-start="3327" data-end="3358">🔧 Spécifications techniques</h2>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+Paramètre | Valeur
+-- | --
+Tension d’alimentation | 3.3V / 5V
+Courant de fonctionnement | < 15 mA
+Méthodes de communication | I2C / UART
+Adresse I2C | 0x57
+Vitesse UART | 9600 bauds
+Température de fonctionnement | -40°C à +85°C
+Dimensions du module | 25.5 × 32 mm (0.98 × 1.26 pouces)
+
+</div></div><!--EndFragment-->
+</body>
+</html>
 
 **# Résultats:**
 
