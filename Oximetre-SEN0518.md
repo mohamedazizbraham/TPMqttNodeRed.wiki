@@ -75,23 +75,21 @@ Oxymètre domestique DIY
 
 Suivi à long terme de la fréquence cardiaque et de la SpO2
 
- <html>
-<body>
-<!--StartFragment--><h2 data-start="3327" data-end="3358">🔧 Spécifications techniques</h2>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Paramètre | Valeur
--- | --
-Tension d’alimentation | 3.3V / 5V
-Courant de fonctionnement | < 15 mA
-Méthodes de communication | I2C / UART
-Adresse I2C | 0x57
-Vitesse UART | 9600 bauds
-Température de fonctionnement | -40°C à +85°C
-Dimensions du module | 25.5 × 32 mm (0.98 × 1.26 pouces)
+ 🔧 Spécifications techniques
 
-</div></div><!--EndFragment-->
-</body>
-</html>
+Tension d’alimentation : 3.3 V / 5 V
+
+Courant de fonctionnement : inférieur à 15 mA
+
+Méthodes de communication : I²C / UART
+
+Adresse I²C : 0x57
+
+Vitesse de transmission UART : 9600 bauds
+
+Température de fonctionnement : de -40 °C à +85 °C
+
+Dimensions du module : 25.5 × 32 mm (0.98 × 1.26 pouces)
 
 **# Résultats:**
 
