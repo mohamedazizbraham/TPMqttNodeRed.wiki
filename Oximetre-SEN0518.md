@@ -61,6 +61,8 @@ void loop()
   //Serial.println("stop measuring...");
   //MAX30102.sensorEndCollect();
 }
+
+
 Montage:
 ![WhatsApp Image 2025-10-14 à 11 40 58_cc5873ff](https://github.com/user-attachments/assets/0119ba6f-9bb8-43e4-b272-c93a627349fb)
 
