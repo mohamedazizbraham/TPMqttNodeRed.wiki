@@ -36,7 +36,7 @@ lib_deps =
 ```
 
 ### src/main.cpp
-Le code complet est disponible dans le repository.
+Le code complet est disponible dans le repository. (WPSE335/main.cpp)
 
 ## 🚀 Utilisation
 
