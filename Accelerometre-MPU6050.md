@@ -1,6 +1,3 @@
-Voici un récapitulatif pour ton GitHub Wiki :
-
-```markdown
 # ESP32 FireBeetle + MPU6050 - Guide de montage
 
 ## 🔌 Branchements
@@ -15,7 +12,6 @@ Voici un récapitulatif pour ton GitHub Wiki :
 ## 📦 Configuration PlatformIO
 
 ### platformio.ini
-```ini
 [env:firebeetle32]
 platform = espressif32
 board = firebeetle32
@@ -26,7 +22,6 @@ lib_deps =
     adafruit/Adafruit MPU6050@^2.2.4
     adafruit/Adafruit Unified Sensor@^1.1.9
     adafruit/Adafruit BusIO@^1.14.5
-```
 
 ### src/main.cpp
 Le code complet est disponible dans le repository.
