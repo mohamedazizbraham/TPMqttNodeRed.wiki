@@ -24,7 +24,7 @@ lib_deps =
     adafruit/Adafruit BusIO@^1.14.5
 
 ### src/main.cpp
-Le code complet est disponible dans le repository.
+Le code complet est disponible dans le repository. **_( accelerometer/main.cpp )_**
 
 ## 🚀 Utilisation
 
@@ -32,33 +32,11 @@ Le code complet est disponible dans le repository.
 2. **Compiler et uploader** le code avec PlatformIO
 3. **Ouvrir le moniteur série** à 115200 bauds
 
-## 📊 Sortie attendue
+## 📊 Sortie obtenue
 
 Le capteur affiche en continu :
 - **Accélération** sur les 3 axes (m/s²)
 - **Rotation** du gyroscope (rad/s)
 - **Température** interne (°C)
-
-## ✅ Test de fonctionnement
-
-- Au repos, Z devrait afficher ~9.8 m/s² (gravité terrestre)
-- Bouger le capteur modifie les valeurs d'accélération et de rotation
-- La température reste stable autour de 25-30°C
-
-## ⚙️ Configuration
-
-Le code permet d'ajuster :
-- **Plage accéléromètre** : 2G, 4G, 8G, 16G
-- **Plage gyroscope** : 250°/s, 500°/s, 1000°/s, 2000°/s
-- **Filtre passe-bas** : 5Hz à 260Hz
-- **Fréquence d'affichage** : modifier `delay(500)` dans `loop()`
-
-## 🔧 Dépannage
-
-Si le capteur n'est pas détecté :
-- Vérifier les connexions (surtout VCC et GND)
-- S'assurer que le MPU6050 est alimenté en 3.3V
-- Tester avec un scanner I2C (adresse par défaut : 0x68)
-```
 
 ![WhatsApp Image 2025-10-14 à 11 13 46_77cb7825](https://github.com/user-attachments/assets/e9805248-71be-417d-b3ec-cc3bb02f120b)
