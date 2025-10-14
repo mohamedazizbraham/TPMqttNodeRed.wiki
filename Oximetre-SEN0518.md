@@ -1,3 +1,4 @@
+**# Code**
 /*!
  * @file  gainHeartbeatSPO2.ino
  * @n experiment phenomena: get the heart rate and blood oxygenation, during the update the data obtained does not change
@@ -65,6 +66,19 @@ void loop()
 
 **# Montage:**
 ![WhatsApp Image 2025-10-14 à 11 40 58_cc5873ff](https://github.com/user-attachments/assets/0119ba6f-9bb8-43e4-b272-c93a627349fb)
+
+# ## Applications
+Heart rate blood oxygen project
+Home heart rate oximeter
+Long-term heart rate and blood oxygen monitoring project
+## # Specification
+Power Supply Voltage: 3.3V/5V
+Working Current: <15mA
+Communication Method: I2C/UART
+I2C Address: 0x57
+Serial Port Baud Rate: 9600
+Operating Temperature Range: -40℃~85℃
+Product Size: 25.5×32mm/0.98×1.26inch
 
 **# Résultats:**
 
