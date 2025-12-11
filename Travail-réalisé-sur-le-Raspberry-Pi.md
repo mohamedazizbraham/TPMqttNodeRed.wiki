@@ -34,13 +34,13 @@ ps -ef | grep ssh
 1. Tester la connectivité avec un **ping** :
 
 ```bash
-ping 172.18.32.66
+ping 172.18.32.39
 ```
 
 2. Démarrer une session SSH depuis un poste de TP :
 
 ```bash
-ssh iot@172.18.32.66
+ssh iot@172.18.32.39
 ```
 
 > ⚠️ Le poste de TP doit être connecté au même réseau local (ISIS).  
