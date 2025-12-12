@@ -6,7 +6,7 @@
 ip a
 ```
 
-- Adresse IPv4 obtenue : **172.18.32.39/24**  
+- Adresse IPv4 obtenue : **172.18.32.37/24**  
 - Adresse MAC : **88:a2:9e:3d:81:8d**  
 
 > 💡 Alternative : `hostname -I` pour récupérer l’adresse IPv4.
@@ -34,13 +34,13 @@ ps -ef | grep ssh
 1. Tester la connectivité avec un **ping** :
 
 ```bash
-ping 172.18.32.39
+ping 172.18.32.37
 ```
 
 2. Démarrer une session SSH depuis un poste de TP :
 
 ```bash
-ssh iot@172.18.32.39
+ssh iot@172.18.32.37
 ```
 
 > ⚠️ Le poste de TP doit être connecté au même réseau local (ISIS).  
