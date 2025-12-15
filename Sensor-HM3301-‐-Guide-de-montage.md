@@ -48,5 +48,5 @@ Le code complet est disponible dans le repository. (SENSOR-HM3301/main.cpp)
 
 ## 📊 Sorties attendues
 
-<img width="447" height="365" alt="HM3301 sorties attendues" src="https://github.com/user-attachments/assets/8f8bfe17-24f6-4116-9c7a-9052cad5ae95" />
+<img width="800" height="365" alt="HM3301 sorties attendues" src="https://github.com/user-attachments/assets/8f8bfe17-24f6-4116-9c7a-9052cad5ae95" />
 
